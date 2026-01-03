@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Environment variables
+.env
+
+# Project specific
+dumps/
+backups/
+*.dmp
+
+# IDEs
+.vscode/
+.idea/
